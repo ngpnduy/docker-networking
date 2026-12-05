@@ -1,0 +1,244 @@
+2026-12-05T08:51:57Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.04%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.11%","MemUsage":"15.64MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"13.9kB / 885B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.84kB / 252B","PIDs":"1"}
+2026-12-05T08:52:01Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.04%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.38%","MemUsage":"16.33MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"13.9kB / 885B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.84kB / 252B","PIDs":"1"}
+2026-12-05T08:52:05Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.02%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.32%","MemUsage":"16.17MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"13.9kB / 885B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.84kB / 252B","PIDs":"1"}
+2026-12-05T08:52:09Z
+{"BlockIO":"0B / 0B","CPUPerc":"1.73%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.47%","MemUsage":"29.37MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"13.9kB / 885B","PIDs":"7"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.84kB / 252B","PIDs":"1"}
+2026-12-05T08:52:14Z
+{"BlockIO":"0B / 0B","CPUPerc":"24.05%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.50%","MemUsage":"29.45MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"985kB / 57.3kB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.84kB / 252B","PIDs":"1"}
+2026-12-05T08:52:18Z
+{"BlockIO":"0B / 0B","CPUPerc":"14.50%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"7.75%","MemUsage":"19.83MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"3.24MB / 1.63GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:52:22Z
+{"BlockIO":"0B / 0B","CPUPerc":"10.65%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"7.94%","MemUsage":"20.32MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"4.33MB / 3.42GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:52:26Z
+{"BlockIO":"0B / 0B","CPUPerc":"9.56%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"7.89%","MemUsage":"20.21MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"5.53MB / 5.33GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:52:30Z
+{"BlockIO":"0B / 0B","CPUPerc":"18.05%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"8.07%","MemUsage":"20.67MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"6.67MB / 7.19GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:52:34Z
+{"BlockIO":"0B / 0B","CPUPerc":"14.16%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"7.79%","MemUsage":"19.95MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"7.76MB / 9.06GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:52:39Z
+{"BlockIO":"0B / 0B","CPUPerc":"30.50%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"7.08%","MemUsage":"18.12MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"1.09GB / 9.79GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:52:43Z
+{"BlockIO":"0B / 0B","CPUPerc":"33.19%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.70%","MemUsage":"17.14MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"2.5GB / 9.79GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:52:47Z
+{"BlockIO":"0B / 0B","CPUPerc":"28.55%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.59%","MemUsage":"16.88MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"4.73GB / 9.79GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:52:51Z
+{"BlockIO":"0B / 0B","CPUPerc":"33.16%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.76%","MemUsage":"17.3MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"6.56GB / 9.79GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:52:55Z
+{"BlockIO":"0B / 0B","CPUPerc":"32.73%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.60%","MemUsage":"16.89MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"8.36GB / 9.79GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:52:59Z
+{"BlockIO":"0B / 0B","CPUPerc":"1.74%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.54%","MemUsage":"16.73MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.8GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:53:03Z
+{"BlockIO":"0B / 0B","CPUPerc":"1.73%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.58%","MemUsage":"16.84MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.8GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:53:07Z
+{"BlockIO":"0B / 0B","CPUPerc":"1.75%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.58%","MemUsage":"16.84MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.81GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:53:12Z
+{"BlockIO":"0B / 0B","CPUPerc":"1.74%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.56%","MemUsage":"16.79MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.81GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:53:16Z
+{"BlockIO":"0B / 0B","CPUPerc":"1.69%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.49%","MemUsage":"16.62MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.82GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:53:20Z
+{"BlockIO":"0B / 0B","CPUPerc":"2.87%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.47%","MemUsage":"16.57MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.83GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:53:24Z
+{"BlockIO":"0B / 0B","CPUPerc":"2.91%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.56%","MemUsage":"16.79MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.85GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:53:27Z
+{"BlockIO":"0B / 0B","CPUPerc":"2.96%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.47%","MemUsage":"16.56MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.87GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:53:31Z
+{"BlockIO":"0B / 0B","CPUPerc":"4.28%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.49%","MemUsage":"16.62MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.9GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.43kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"4.88kB / 252B","PIDs":"1"}
+2026-12-05T08:53:35Z
+{"BlockIO":"0B / 0B","CPUPerc":"2.96%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.49%","MemUsage":"16.61MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.92GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:53:39Z
+{"BlockIO":"0B / 0B","CPUPerc":"16.84%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.49%","MemUsage":"29.41MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:53:43Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.35%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.51%","MemUsage":"29.45MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:53:47Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.43%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.39%","MemUsage":"29.16MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:53:51Z
+{"BlockIO":"0B / 0B","CPUPerc":"3.35%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.40%","MemUsage":"29.19MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:53:55Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.38%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.46%","MemUsage":"29.35MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:53:59Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.37%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.55%","MemUsage":"29.57MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:03Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.27%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.49%","MemUsage":"29.41MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.63GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:07Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.31%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.44%","MemUsage":"29.3MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:12Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.16%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.53%","MemUsage":"29.52MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:16Z
+{"BlockIO":"0B / 0B","CPUPerc":"1.44%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.58%","MemUsage":"29.65MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:20Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.31%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.48%","MemUsage":"29.38MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:24Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.35%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.45%","MemUsage":"29.3MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:28Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.33%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.59%","MemUsage":"29.66MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:32Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.30%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.61%","MemUsage":"29.73MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:36Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.38%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.52%","MemUsage":"29.48MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:40Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.34%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.52%","MemUsage":"29.5MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:44Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.23%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.49%","MemUsage":"29.42MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:48Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.38%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.44%","MemUsage":"29.29MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:53Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.30%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.45%","MemUsage":"29.32MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:54:57Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.22%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.54%","MemUsage":"29.55MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:01Z
+{"BlockIO":"0B / 0B","CPUPerc":"3.23%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.45%","MemUsage":"29.3MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:05Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.41%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.45%","MemUsage":"29.31MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:09Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.41%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.51%","MemUsage":"29.47MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:13Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.39%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.41%","MemUsage":"29.22MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:17Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.35%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.52%","MemUsage":"29.48MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:21Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.32%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.52%","MemUsage":"29.48MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:25Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.15%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.41%","MemUsage":"29.21MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:29Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.42%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.55%","MemUsage":"29.56MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:34Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.37%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.44%","MemUsage":"29.28MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:38Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.27%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"11.43%","MemUsage":"29.26MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"2"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:42Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.04%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.29%","MemUsage":"16.11MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:46Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.03%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.24%","MemUsage":"15.98MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:50Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.04%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.21%","MemUsage":"15.9MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:54Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.03%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.34%","MemUsage":"16.23MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:55:58Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.02%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.29%","MemUsage":"16.11MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}
+2026-12-05T08:56:02Z
+{"BlockIO":"0B / 0B","CPUPerc":"0.04%","Container":"e47eb48fb828","ID":"e47eb48fb828","MemPerc":"6.18%","MemUsage":"15.83MiB / 256MiB","Name":"dn-a-processor-1","NetIO":"9.64GB / 9.95GB","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"1573e08a905b","ID":"1573e08a905b","MemPerc":"0.01%","MemUsage":"420KiB / 5.26GiB","Name":"dn-anchor-encrypted","NetIO":"4.62kB / 252B","PIDs":"1"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"db2c67cfb72d","ID":"db2c67cfb72d","MemPerc":"0.01%","MemUsage":"424KiB / 5.26GiB","Name":"dn-anchor-overlay","NetIO":"5.08kB / 252B","PIDs":"1"}

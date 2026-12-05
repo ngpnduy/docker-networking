@@ -1,0 +1,84 @@
+dn-b
+Sat Dec  5 08:33:41 AM UTC 2026
+Linux dn-b 7.0.0-38-generic #38-Ubuntu SMP PREEMPT_DYNAMIC Fri Sep  4 09:28:02 UTC 2026 aarch64 GNU/Linux
+Architecture:                            aarch64
+CPU op-mode(s):                          64-bit
+Byte Order:                              Little Endian
+CPU(s):                                  4
+On-line CPU(s) list:                     0-3
+Vendor ID:                               Apple
+Model name:                              -
+Model:                                   0
+Thread(s) per core:                      1
+Core(s) per socket:                      4
+Socket(s):                               1
+Stepping:                                0x0
+BogoMIPS:                                48.00
+Flags:                                   fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp asimdhp cpuid asimdrdm jscvt fcma lrcpc dcpop sha3 asimddp sha512 asimdfhm dit uscat ilrcpc flagm sb paca pacg dcpodp flagm2 frint bf16 bti afp
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-3
+Vulnerability Gather data sampling:      Not affected
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Not affected
+Vulnerability Itlb multihit:             Not affected
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Not affected
+Vulnerability Old microcode:             Not affected
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Not affected
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Vulnerable
+Vulnerability Spectre v1:                Mitigation; __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; CSV2, but not BHB
+Vulnerability Srbds:                     Not affected
+Vulnerability Tsa:                       Not affected
+Vulnerability Tsx async abort:           Not affected
+Vulnerability Vmscape:                   Not affected
+               total        used        free      shared  buff/cache   available
+Mem:           5.3Gi       2.3Gi       812Mi        50Mi       2.4Gi       2.9Gi
+Swap:          4.0Gi          0B       4.0Gi
+Client: Docker Engine - Community
+ Version:           29.10.1
+ API version:       1.57
+ Go version:        go1.27.4
+ Git commit:        c48360f
+ Built:             Tue Nov 24 19:44:23 2026
+ OS/Arch:           linux/arm64
+ Context:           default
+
+Server: Docker Engine - Community
+ Engine:
+  Version:          29.10.1
+  API version:      1.57 (minimum version 1.40)
+  Go version:       go1.27.4
+  Git commit:       54cd494
+  Built:            Tue Nov 24 19:44:43 2026
+  OS/Arch:          linux/arm64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.3
+  GitCommit:        v1.5.3-0-g46365c62
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+Docker Compose version v5.8.1
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s1           UP             192.168.64.11/24 fd06:8c43:9ee5:2c92:86ba:babd:e73d:372a/64 fd06:8c43:9ee5:2c92:e83a:84ff:fe2d:72a1/64 fe80::e83a:84ff:fe2d:72a1/64 
+docker0          DOWN           172.17.0.1/16 fe80::4076:98ff:febb:a05c/64 
+br-49eefb3a1ccc  DOWN           172.18.0.1/16 fe80::482f:aaff:fef6:39f/64 
+docker_gwbridge  UP             172.19.0.1/16 fe80::5cff:51ff:fed5:36ae/64 
+vethe9e2428@if13 UP             fe80::b8e2:cdff:fe54:d291/64 
+veth908225c@if20 UP             fe80::ecf4:8dff:fec0:f217/64 
+vethaacc343@if37 UP             fe80::10c5:93ff:fe57:a556/64 
+vethf6ff339@if41 UP             fe80::4869:83ff:fed0:d890/64 
+veth83107c0@if45 UP             fe80::d087:77ff:fe91:4556/64 
+default via 192.168.64.1 dev enp0s1 proto dhcp src 192.168.64.11 metric 100 
+172.17.0.0/16 dev docker0 proto kernel scope link src 172.17.0.1 linkdown 
+172.18.0.0/16 dev br-49eefb3a1ccc proto kernel scope link src 172.18.0.1 linkdown 
+172.19.0.0/16 dev docker_gwbridge proto kernel scope link src 172.19.0.1 
+192.168.64.0/24 dev enp0s1 proto kernel scope link src 192.168.64.11 metric 100 

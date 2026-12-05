@@ -1,0 +1,2 @@
+dn-overlay driver=overlay attachable=true options={"com.docker.network.driver.overlay.vxlanid_list":"4097"}
+dn-encrypted driver=overlay attachable=true options={"com.docker.network.driver.overlay.vxlanid_list":"4098","encrypted":""}

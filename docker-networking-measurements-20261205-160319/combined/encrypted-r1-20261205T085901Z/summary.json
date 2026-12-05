@@ -1,0 +1,42 @@
+{
+  "latency": {
+    "attempts": 100,
+    "failures": 0,
+    "success_pct": 100.0,
+    "p50_ms": 1.715,
+    "p95_ms": 2.088,
+    "longest_failure_streak_requests": 0
+  },
+  "app-latency": {
+    "attempts": 100,
+    "failures": 0,
+    "success_pct": 100.0,
+    "p50_ms": 2.2880000000000003,
+    "p95_ms": 2.861,
+    "longest_failure_streak_requests": 0
+  },
+  "stability": {
+    "attempts": 120,
+    "failures": 0,
+    "success_pct": 100.0,
+    "p50_ms": 8.558,
+    "p95_ms": 11.103,
+    "longest_failure_streak_requests": 0
+  },
+  "tcp-forward": {
+    "receiver_mbps": 2582.7420216453834
+  },
+  "tcp-reverse": {
+    "receiver_mbps": 2521.420343566605
+  },
+  "udp-10M": {
+    "receiver_mbps": 9.99929003904785,
+    "lost_percent": 0,
+    "jitter_ms": 0.05692266083667959
+  },
+  "udp-50M": {
+    "receiver_mbps": 49.97779119483372,
+    "lost_percent": 0.03456154835736641,
+    "jitter_ms": 0.012075585324591739
+  }
+}
