@@ -1,0 +1,20 @@
+# TYPE lab_requests_total counter
+lab_requests_total{role="processor",method="overlay"} 1421
+# TYPE lab_errors_total counter
+lab_errors_total{role="processor",method="overlay"} 0
+# TYPE lab_response_bytes_total counter
+lab_response_bytes_total{role="processor",method="overlay"} 136416
+# TYPE lab_request_duration_seconds histogram
+lab_request_duration_seconds_bucket{role="processor",method="overlay",le="0.005"} 111
+lab_request_duration_seconds_bucket{role="processor",method="overlay",le="0.01"} 1129
+lab_request_duration_seconds_bucket{role="processor",method="overlay",le="0.025"} 1185
+lab_request_duration_seconds_bucket{role="processor",method="overlay",le="0.05"} 1185
+lab_request_duration_seconds_bucket{role="processor",method="overlay",le="0.1"} 1186
+lab_request_duration_seconds_bucket{role="processor",method="overlay",le="0.25"} 1186
+lab_request_duration_seconds_bucket{role="processor",method="overlay",le="0.5"} 1186
+lab_request_duration_seconds_bucket{role="processor",method="overlay",le="1"} 1421
+lab_request_duration_seconds_bucket{role="processor",method="overlay",le="2"} 1421
+lab_request_duration_seconds_bucket{role="processor",method="overlay",le="5"} 1421
+lab_request_duration_seconds_bucket{role="processor",method="overlay",le="+Inf"} 1421
+lab_request_duration_seconds_sum{role="processor",method="overlay"} 129.28290540998205
+lab_request_duration_seconds_count{role="processor",method="overlay"} 1421

@@ -1,0 +1,6 @@
+NAMES                 PORTS
+dn-a-processor-1      127.0.0.1:8081->8000/tcp
+dn-a-prometheus-1     127.0.0.1:9090->9090/tcp
+dn-a-grafana-1        127.0.0.1:3000->3000/tcp
+dn-anchor-encrypted   8000/tcp
+dn-anchor-overlay     8000/tcp

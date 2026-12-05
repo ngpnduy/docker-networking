@@ -1,0 +1,3 @@
+ID                            HOSTNAME   STATUS    AVAILABILITY   MANAGER STATUS   ENGINE VERSION
+jjg1eg74s7yvihbb0p52ue0ft *   dn-a       Ready     Active         Leader           29.10.1
+lk3wbq3ti2ogw70a0s5326ijx     dn-b       Ready     Active                          29.10.1
