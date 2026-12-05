@@ -81,6 +81,8 @@ bash scripts/benchmark.sh direct r1
 
 `compose*.yml`: A/B, overlay overrides, monitoring profiles. `scripts/`: cài Ubuntu, init Swarm, bật/tắt lab, benchmark, resource sampling, security scan, tổng hợp kết quả.
 
+`scripts/overlay-check.sh` kiểm chứng overlay/encrypted trước khi đo (2 node, DNS, không publish port, VXLAN/ESP trên dây); `scripts/compare-modes.py` sinh bảng so sánh Task 3 từ raw data. Hướng dẫn và bản nháp của Người 2 ở `nguoi2/`.
+
 `monitoring/`: Prometheus config, Grafana datasource và dashboard tự provision.
 
 `docs/`: phân công, hướng dẫn UTM, runbook, biểu mẫu report và tài liệu tham khảo. `results/`: vị trí lưu dữ liệu thực nghiệm của nhóm; hiện trống.

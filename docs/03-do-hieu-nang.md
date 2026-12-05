@@ -97,6 +97,8 @@ python3 scripts/report-results.py results > results/performance-summary.md
 
 Chạy ở A sẽ có performance cùng resource A. Copy các thư mục `resources-b-*` từ B vào cùng `results/` trên A hoặc gom cả hai về Mac rồi chạy script tại đó để bảng có đủ A+B. Script chỉ đọc dữ liệu, không cần Docker để tổng hợp. Nếu một nhãn bị đo hai lần, chuyển bản bị thay thế sang thư mục archive ngoài input trước; không xóa dữ liệu gốc.
 
+Bảng gọn theo đúng 5 nhóm metric, bảng resource busy − idle và % chênh lệch so với direct: `python3 scripts/compare-modes.py results --csv results/task3-per-run.csv > results/task3-comparison.md` (xem `nguoi2/runbook-nguoi2.md`). Tag resource phải theo dạng `<mode>-r<n>-idle|busy`.
+
 `N/A` nghĩa là thiếu phép đo. Bảng có ghi số lượt thật; cần đủ ba lượt hợp lệ mỗi mode trước khi nộp. Script cung cấp mean/SD từng cửa sổ idle/busy; nhóm tính chênh lệch tương ứng và diễn giải như mục 5, không lấy số CPU khác thang đo trừ nhau.
 
 Điền **mean ± sample SD qua 3 lượt** cho metric liên tục; giữ raw từng lượt trong phụ lục. Với p95, ghi rõ “mean of per-run p95”, không gọi là p95 gộp của mọi sample. Với stability, có thể báo range qua ba lượt hoặc tổng số thành công/tổng attempts kèm thời lượng.
