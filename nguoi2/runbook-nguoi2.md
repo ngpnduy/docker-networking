@@ -90,9 +90,11 @@ Gom resource của B về cùng chỗ với kết quả A, ví dụ từ Mac (th
 ```bash
 scp -r user@A_IP:~/docker-networking/results ./results-all
 scp -r user@B_IP:~/docker-networking/results/resources-b-* ./results-all/
-python3 scripts/compare-modes.py results-all --csv results-all/task3-per-run.csv > results-all/task3-comparison.md
+python3 scripts/compare-modes.py results-all --csv results-all/task3-per-run.csv -o results-all/task3-comparison.md
 python3 scripts/report-results.py results-all > results-all/performance-summary.md
 ```
+
+Trên Windows thay `python3` bằng `python` (hoặc `py`) và dùng `-o` thay cho dấu `>`: PowerShell ghi file bằng `>` theo mã hóa khác UTF-8, làm hỏng các ký tự ±, ≈.
 
 `scripts/compare-modes.py` (mới, chỉ dùng thư viện chuẩn Python) in ra:
 

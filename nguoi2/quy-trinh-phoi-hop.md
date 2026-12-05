@@ -137,7 +137,8 @@ Nghỉ khoảng như nhau giữa các lượt (ví dụ 1–2 phút). Lượt di
 mkdir results-all
 cp -r collected/a/results/* results-all/
 cp -r collected/b/results/resources-b-* collected/b/results/check-b-* collected/b/results/env-* results-all/
-python3 scripts/compare-modes.py results-all --csv results-all/task3-per-run.csv > results-all/task3-comparison.md
+python3 scripts/compare-modes.py results-all --csv results-all/task3-per-run.csv -o results-all/task3-comparison.md
+# Windows: python scripts/compare-modes.py ... (giống hệt, chỉ đổi python3 thành python)
 ```
 
 1. Đọc mục **Checks** cuối `task3-comparison.md`; xử lý hết cảnh báo (thiếu lượt, thiếu resource, UDP không đạt rate…).

@@ -184,7 +184,11 @@ class CompareModesTests(unittest.TestCase):
             self.assertIn("missing resources-a-overlay-r1-idle", text)
             csv_path = root / "per-run.csv"
             mod.write_csv(runs, csv_path)
-            self.assertEqual(len(list(csv.DictReader(csv_path.open()))), 4)
+            with csv_path.open(encoding="utf-8") as handle:
+                self.assertEqual(len(list(csv.DictReader(handle))), 4)
+            report = root / "report.md"
+            mod.main([str(root), "-o", str(report)])
+            self.assertIn("Table A", report.read_text(encoding="utf-8"))
 
     def test_duplicate_run_is_rejected(self):
         mod = self.load()

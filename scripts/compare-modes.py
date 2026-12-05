@@ -10,6 +10,7 @@ CSV for charts. Missing values stay N/A; nothing is filled with zero.
 
     python3 scripts/compare-modes.py results > results/task3-comparison.md
     python3 scripts/compare-modes.py results --csv results/task3-per-run.csv
+    py scripts/compare-modes.py results -o results/task3-comparison.md   (Windows)
 """
 import argparse
 import csv
@@ -322,7 +323,7 @@ def write_csv(runs, path):
     if not rows:
         return
     keys = list(dict.fromkeys(k for r in rows for k in r))
-    with open(path, "w", newline="") as handle:
+    with open(path, "w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=keys)
         writer.writeheader()
         for r in rows:
@@ -333,12 +334,19 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("root", nargs="?", default="results", type=Path)
     parser.add_argument("--csv", type=Path, help="also write one row per run, for charts")
+    parser.add_argument("-o", "--output", type=Path, help="write the Markdown report to this UTF-8 file instead of stdout")
     args = parser.parse_args(argv)
     warnings = []
     runs = load_runs(args.root, warnings)
     attach_resources(runs, load_resources(args.root), warnings)
     sanity_checks(runs, warnings)
-    print_report(runs, warnings, sys.stdout)
+    if args.output:
+        with open(args.output, "w", encoding="utf-8") as handle:
+            print_report(runs, warnings, handle)
+    else:
+        # Windows consoles default to cp1252, which cannot encode ±, ≈ or →.
+        sys.stdout.reconfigure(encoding="utf-8")
+        print_report(runs, warnings, sys.stdout)
     if args.csv:
         write_csv(runs, args.csv)
 
