@@ -1,0 +1,15 @@
+services:
+  data:
+    ports: !reset []
+    networks:
+      lab:
+        aliases: [data]
+  iperf:
+    ports: !reset []
+    networks:
+      lab:
+        aliases: [iperf]
+networks:
+  lab:
+    external: true
+    name: ${LAB_NETWORK:?Use scripts/lab.sh}

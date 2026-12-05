@@ -1,0 +1,33 @@
+name: dn-b
+services:
+  data:
+    image: docker-networking-lab:local
+    build: ./app
+    environment:
+      ROLE: data
+    ports: ["${BIND_IP:-0.0.0.0}:8080:8000"]
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+    cpus: 1
+    healthcheck:
+      test: [CMD, curl, -fsS, "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+  iperf:
+    image: docker-networking-lab:local
+    build: ./app
+    profiles: [bench]
+    command: [iperf3, -s]
+    ports:
+      - "${BIND_IP:-0.0.0.0}:5201:5201/tcp"
+      - "${BIND_IP:-0.0.0.0}:5201:5201/udp"
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+    cpus: 1
