@@ -1,0 +1,4 @@
+# Keep shell scripts and benchmark inputs portable across hosts.
+* text=auto eol=lf
+*.png binary
+*.pdf binary
