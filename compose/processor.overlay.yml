@@ -1,0 +1,9 @@
+services:
+  processor:
+    networks:
+      default:
+      lab:
+networks:
+  lab:
+    external: true
+    name: ${LAB_NETWORK:?Use scripts/lab.sh}

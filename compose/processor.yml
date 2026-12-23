@@ -1,0 +1,44 @@
+name: dn-a
+services:
+  processor:
+    image: docker-networking-lab:local
+    build: ../app
+    environment:
+      ROLE: processor
+      DATA_URL: ${DATA_URL:-http://${B_IP:?Set B_IP}:8080}
+      METHOD: ${METHOD:-direct}
+    ports: ["127.0.0.1:8081:8000"]
+    read_only: true
+    tmpfs: ["/tmp"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 256m
+    cpus: 1
+    healthcheck:
+      test: [CMD, curl, -fsS, "http://localhost:8000/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+  prometheus:
+    image: prom/prometheus:v3.5.0
+    profiles: [monitor]
+    ports: ["127.0.0.1:9090:9090"]
+    volumes:
+      - ../monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prom-data:/prometheus
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.retention.time=2d"]
+  grafana:
+    image: grafana/grafana:12.1.1
+    profiles: [monitor]
+    ports: ["127.0.0.1:3000:3000"]
+    environment:
+      GF_SECURITY_ADMIN_USER: admin
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:?Set GRAFANA_PASSWORD in .env}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ../monitoring/provisioning:/etc/grafana/provisioning:ro
+      - ../monitoring/dashboards:/var/lib/grafana/dashboards:ro
+volumes:
+  prom-data:
+  grafana-data:
