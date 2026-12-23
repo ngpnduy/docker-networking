@@ -1,0 +1,21 @@
+{
+  "end": {
+    "sum_sent": {
+      "start": 0,
+      "end": 19.999998,
+      "seconds": 19.999998,
+      "bytes": 9252372480,
+      "bits_per_second": 3700949362.094936,
+      "retransmits": 364,
+      "sender": true
+    },
+    "sum_received": {
+      "start": 0,
+      "end": 20.001821,
+      "seconds": 20.001821,
+      "bytes": 9252614296,
+      "bits_per_second": 3700708768.866595,
+      "sender": true
+    }
+  }
+}

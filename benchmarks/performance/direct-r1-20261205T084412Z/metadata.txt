@@ -1,0 +1,5 @@
+method=direct
+repeat=r1
+target=192.168.64.11
+data_url=http://192.168.64.11:8080
+utc=2026-12-05T08:44:12Z

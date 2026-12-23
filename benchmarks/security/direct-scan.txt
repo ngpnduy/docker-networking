@@ -1,0 +1,9 @@
+Starting Nmap 7.93 ( https://nmap.org ) at 2026-12-05 09:13 UTC
+Nmap scan report for 192.168.64.11
+Host is up (0.00069s latency).
+
+PORT     STATE SERVICE
+5201/tcp open  targus-getdata1
+8080/tcp open  http-proxy
+
+Nmap done: 1 IP address (1 host up) scanned in 0.03 seconds
